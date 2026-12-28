@@ -235,24 +235,47 @@ Example entry:
 - Use a smaller/faster Ollama model
 
 ## Contributing
+## Development & Contributions
 
-Contributions are welcome! Feel free to:
-- Report bugs
-- Suggest new features
-- Submit pull requests
+This repository is based on an existing multi-document RAG implementation. I am exploring its architecture, understanding the retrieval pipeline, and working towards extending its functionality.
 
-## License
+My development focus includes:
 
-MIT License - Feel free to use this project for learning and development.
-
-## Acknowledgments
-
-- Original inspiration: [Building a Multi-Document RAG System](https://amanxai.com/2026/01/06/building-a-multi-document-rag-system/) by Aman
-- Built with [LangChain](https://github.com/langchain-ai/langchain)
-- Vector database: [Chroma](https://www.trychroma.com/)
-- LLM inference: [Ollama](https://ollama.ai/)
-- Embeddings: [HuggingFace Sentence Transformers](https://huggingface.co/sentence-transformers)
+- Understanding document ingestion and text chunking.
+- Exploring embedding generation and semantic search.
+- Studying vector storage and document retrieval using ChromaDB.
+- Improving retrieval quality and answer generation.
+- Expanding automated testing and evaluation.
+- Exploring advanced RAG capabilities.
 
 ## Future Enhancements
 
-See [TODO.md](TODO.md) for planned features and improvements.
+The following improvements are planned:
+
+- Query expansion and rewriting.
+- Improved retrieval evaluation and quality reports.
+- Citation generation for retrieved information.
+- Multimodal PDF support for images and tables.
+- Automatic summarization of lengthy documents.
+- Exporting generated answers as structured reports.
+- Improved test coverage and CI/CD integration.
+
+See [TODO.md](TODO.md) for the detailed development roadmap.
+
+## Acknowledgments
+
+This project builds upon the existing work in [PrinceKay145/multiDocRAG](https://github.com/PrinceKay145/multiDocRAG).
+
+Additional inspiration and technologies:
+
+- Original inspiration: [Building a Multi-Document RAG System](https://amanxai.com/2026/01/06/building-a-multi-document-rag-system/) by Aman.
+- Framework: [LangChain](https://github.com/langchain-ai/langchain).
+- Vector database: [ChromaDB](https://www.trychroma.com/).
+- LLM inference: [Ollama](https://ollama.ai/).
+- Embeddings: [HuggingFace Sentence Transformers](https://huggingface.co/sentence-transformers).
+
+## License
+
+This project includes the original MIT License. Refer to the repository's license terms for usage and redistribution conditions.
+
+
